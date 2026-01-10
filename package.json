@@ -1,0 +1,11 @@
+{
+  "name": "stealth-pay-core",
+  "version": "0.1.0",
+  "description": "Privacy-as-a-Service for Solana",
+  "dependencies": {
+    "@solana/web3.js": "latest",
+    "@arcium/sdk": "latest",
+    "next": "latest",
+    "react": "latest"
+  }
+}
